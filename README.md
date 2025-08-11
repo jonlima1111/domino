@@ -1,0 +1,2 @@
+# domino
+placar de dominó
